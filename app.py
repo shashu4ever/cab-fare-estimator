@@ -429,7 +429,6 @@ if st.button(t["button"], type="primary", use_container_width=True):
                 <span class="pill">📍 {distance} mi</span>
                 <span class="pill">🕒 {hour:02d}:00 • {day_name}</span>
             </div>
-            {surge_html}
         </div>
     </div>
     """, unsafe_allow_html=True)
